@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>VaporX — Vape Profile</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ✅ Header -->
+  <header class="site-header">
+    <div class="logo">
+      <img src="logo.png" alt="VaporX Logo">
+    </div>
+    <nav class="nav">
+      <ul class="nav-links">
+        <li><a href="#home" class="active">HOME</a></li>
+        <li><a href="#flavors">FLAVORS</a></li>
+        <li><a href="#featured">FEATURED</a></li>
+        <li><a href="#accessories">ACCESSORIES</a></li>
+        <li><a href="#tips">TIPS</a></li>
+        <li><a href="#about">ABOUT</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ✅ Home -->
+  <section id="home">
+    <div>
+      <h1>VaporX — Redefine the Cloud</h1>
+      <p>Discover premium vape flavors crafted for a cleaner, bolder experience.</p>
+      <a href="#flavors" class="btn">Explore Flavors</a>
+    </div>
+  </section>
+
+  <!-- ✅ Flavors -->
+  <section id="flavors">
+    <h2>Flavors & Vape Collections</h2>
+    <div class="flavor-grid">
+      <div class="flavor" onclick="openModal('Black Tornado', 'Smooth dark blend flavor.', '₱350', 'black.jpeg')">
+        <img src="black.jpeg" alt="Black Tornado">
+        <h3>Black Tornado</h3>
+      </div>
+      <div class="flavor" onclick="openModal('Blue Ice', 'Refreshing menthol twist.', '₱350', 'blueice.jpeg')">
+        <img src="blueice.jpeg" alt="">
+        <h3>Blue Ice</h3>
+      </div>
+      <div class="flavor" onclick="openModal('Fresh Burst', 'Citrus fusion hit.', '₱350', 'fresh.jpeg')">
+        <img src="fresh.jpeg" alt="">
+        <h3>Fresh Burst</h3>
+      </div>
+      <div class="flavor" onclick="openModal('Fusion Mix', 'Unique blend of flavors.', '₱350', 'fusion.jpeg')">
+        <img src="fusion.jpeg" alt="">
+        <h3>Fusion Mix</h3>
+      </div>
+      <div class="flavor" onclick="openModal('Pink Lice', 'Sweet strawberry ice.', '₱350', 'pinklice.jpeg')">
+        <img src="pinklice.jpeg" alt="">
+        <h3>Pink Lice</h3>
+      </div>
+      <div class="flavor" onclick="openModal('Purple Snow', 'Cool grape sensation.', '₱350', 'purplesnow.jpeg')">
+        <img src="purplesnow.jpeg" alt="">
+        <h3>Purple Snow</h3>
+      </div>
+      <div class="flavor" onclick="openModal('Rose Rush', 'Soft floral finish.', '₱350', 'rose.jpeg')">
+        <img src="rose.jpeg" alt="">
+        <h3>Rose Rush</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- ✅ Featured -->
+  <section id="featured">
+    <h2>Featured Vapes</h2>
+    <div class="flavor-grid">
+      <div class="flavor">
+        <img src="featured1.jpeg" alt="">
+        <h3>Premium CloudX</h3>
+        <p>Long-lasting battery and elegant finish.</p>
+      </div>
+      <div class="flavor">
+        <img src="featured2.jpeg" alt="">
+        <h3>Storm Mini</h3>
+        <p>Compact design with smooth pull.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ✅ Accessories -->
+  <section id="accessories">
+    <h2>Accessories</h2>
+    <div class="flavor-grid">
+      <div class="flavor">
+        <img src="coil.jpeg" alt="">
+        <h3>Replacement Coils</h3>
+        <p>Keep your vape performing at its best.</p>
+      </div>
+      <div class="flavor">
+        <img src="charger.jpeg" alt="">
+        <h3>Fast Chargers</h3>
+        <p>Power up with quick-charge tech.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ✅ Tips -->
+  <section id="tips">
+    <h2>Vape Tips & Safety</h2>
+    <ul>
+      <li>Always keep your device clean.</li>
+      <li>Charge only with certified chargers.</li>
+      <li>Replace coils regularly.</li>
+      <li>Store liquids away from sunlight.</li>
+    </ul>
+  </section>
+
+  <!-- ✅ About -->
+  <section id="about">
+    <h2>About VaporX</h2>
+    <p>At VaporX, we redefine vaping through innovation and quality. Every flavor is crafted to bring smooth clouds and bold experiences.</p>
+  </section>
+
+  <!-- ✅ Footer -->
+  <footer>
+    <p>© 2025 VaporX. All Rights Reserved.</p>
+  </footer>
+
+  <!-- ✅ Popup Modal -->
+  <div id="popupModal" class="modal">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <div class="modal-content">
+      <img id="modalImg" src="" alt="">
+      <h3 id="modalName"></h3>
+      <p id="modalDesc"></p>
+      <p id="modalPrice" style="margin-top:8px;font-weight:700;color:var(--accent)"></p>
+    </div>
+  </div>
+
+  <!-- ✅ Age Verification -->
+  <div id="ageModal" class="age-modal">
+    <div class="age-content">
+      <h2>Age Verification</h2>
+      <p>This website is for adults only. You must be 18+ to enter.</p>
+      <div class="age-btns">
+        <button id="enterBtn">I’m 18 or Older</button>
+        <button id="denyBtn">Under 18</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
